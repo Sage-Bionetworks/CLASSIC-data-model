@@ -1,37 +1,82 @@
-measuredConstruct,constructDomain,source
-Affect / Mood,Mental Health & Emotional Functioning,DSA-approved in mapping doc
-Anxiety,Mental Health & Emotional Functioning,DSA-approved in mapping doc
-Stress,Mental Health & Emotional Functioning,DSA-approved in mapping doc
-Emotional Regulation,Mental Health & Emotional Functioning,DSA-approved in mapping doc
-Cognition,Cognitive,DSA-approved in mapping doc
-Executive Function,Cognitive,DSA-approved in mapping doc
-Memory,Cognitive,Reclassified to Cognitive per DSA comment thread
-Sleep,Physical Health & Lifestyle,DSA-approved in mapping doc
-Fatigue,Physical Health & Lifestyle,DSA-approved in mapping doc
-Pain,Physical Health & Lifestyle,DSA-approved in mapping doc
-Physical Activity,Physical Health & Lifestyle,DSA-approved in mapping doc
-General Health Status,Physical Health & Lifestyle,DSA-approved in mapping doc
-Daily Living Skills,Functional Ability & Daily Functioning,DSA-approved in mapping doc
-Clinical History,Clinical & Medical History,DSA-approved in mapping doc
-Demographics,Demographics,DSA-approved in mapping doc
-Other,Other,DSA-approved in mapping doc
-Perceived Control,Psychological & Self-Regulatory Functioning,DSA-approved in mapping doc (suggested approval)
-Goal Striving — Selective Primary Control,Psychological & Self-Regulatory Functioning,DSA-approved in mapping doc (suggested approval)
-Memory Perceived Control,Cognitive,Reclassified to Cognitive per DSA comment thread
-Memory Attributions,Cognitive,Reclassified to Cognitive per DSA comment thread
-Perceived Control — Physical Activity,Psychological & Self-Regulatory Functioning,DSA-approved in mapping doc (suggested approval)
-Perceived Control — Domain Specific,Psychological & Self-Regulatory Functioning,DSA-approved in mapping doc (suggested approval)
-Goal Engagement — Domain Specific,Psychological & Self-Regulatory Functioning,DSA-approved in mapping doc (suggested approval)
-Emotional Well-being,Mental Health & Emotional Functioning,DSA-approved in mapping doc (suggested approval)
-Secondary Control Beliefs,Psychological & Self-Regulatory Functioning,DSA-approved in mapping doc (suggested approval)
-Chronic Health Conditions,Clinical & Medical History,DSA-approved in mapping doc (suggested approval)
-Functional Health — ADLs,Functional Ability & Daily Functioning,Domain renamed per DSA comment thread
-Perceived Control — Daily,Psychological & Self-Regulatory Functioning,DSA-approved in mapping doc (suggested approval)
-Goal Striving — Daily,Psychological & Self-Regulatory Functioning,DSA-approved in mapping doc (suggested approval)
-Memory Attributions — Daily,Cognitive,Reclassified to Cognitive per DSA comment thread
-Perceived Control — Domain Specific — Daily,Psychological & Self-Regulatory Functioning,DSA-approved in mapping doc (suggested approval)
-Goal Engagement — Domain Specific — Daily,Psychological & Self-Regulatory Functioning,DSA-approved in mapping doc (suggested approval)
-Emotional Well-being — Daily,Mental Health & Emotional Functioning,DSA-approved in mapping doc (suggested approval)
-Secondary Control Beliefs — Daily,Psychological & Self-Regulatory Functioning,DSA-approved in mapping doc (suggested approval)
-Nutrition — Daily,Physical Health & Lifestyle,DSA-approved in mapping doc (suggested approval)
-Cognitive Function,Cognitive,DSA-approved in mapping doc (suggested approval)
+measuredConstruct,constructDomain,source,notes
+Adaptability,Psychological & Self-Regulatory Functioning,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),
+Adversity and Trauma,Mental Health & Emotional Functioning,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),
+Affect / Mood,Mental Health & Emotional Functioning,DSA-approved in mapping doc,
+Aging Perceptions,Psychological & Self-Regulatory Functioning,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),
+Alcohol Use,Physical Health & Lifestyle,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),
+Anthropometrics and Handedness,Physical Health & Lifestyle,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),
+Anxiety,Mental Health & Emotional Functioning,DSA-approved in mapping doc,
+Chronic Health Conditions,Clinical & Medical History,DSA-approved in mapping doc (suggested approval),
+Clinical History,Clinical & Medical History,DSA-approved in mapping doc,
+Cognition,Cognitive,DSA-approved in mapping doc,
+Cognitive Function,Cognitive,DSA-approved in mapping doc (suggested approval),
+Cognitive Screening,Cognitive,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),
+Daily Living Skills,Functional Ability & Daily Functioning,DSA-approved in mapping doc,
+Demographics,Demographics,DSA-approved in mapping doc,
+Depressive Symptoms,Mental Health & Emotional Functioning,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),
+Device Non-Wear Tracking,Other,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),
+Discrimination,Mental Health & Emotional Functioning,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),
+Domain Value / Importance,Psychological & Self-Regulatory Functioning,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),
+Early Life Experiences,Mental Health & Emotional Functioning,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),
+Emotional Approach Coping,Psychological & Self-Regulatory Functioning,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),
+Emotional Regulation,Mental Health & Emotional Functioning,DSA-approved in mapping doc,
+Emotional Well-being,Mental Health & Emotional Functioning,DSA-approved in mapping doc (suggested approval),
+Empathy,Social,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),
+Executive Function,Cognitive,DSA-approved in mapping doc,
+Family Dynamics,Social,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),
+Fatigue,Physical Health & Lifestyle,DSA-approved in mapping doc,
+Forgiveness,Psychological & Self-Regulatory Functioning,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),
+Functional Health — ADLs,Functional Ability & Daily Functioning,Domain renamed per DSA comment thread,
+Functional Limitation,Functional Ability & Daily Functioning,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),
+General Health Status,Physical Health & Lifestyle,DSA-approved in mapping doc,
+Goal Disengagement and Re-engagement,Psychological & Self-Regulatory Functioning,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),
+Goal Engagement,Psychological & Self-Regulatory Functioning,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),Add Physical Health & Lifestyle when constructSubtype = Physical Activity
+Goal Striving,Psychological & Self-Regulatory Functioning,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),
+Health Behaviors,Physical Health & Lifestyle,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),
+Healthcare Utilization,Clinical & Medical History,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),
+Identity,Psychological & Self-Regulatory Functioning,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),
+Inflammatory Biomarkers / HPA Axis,Biological / Physiological Measures,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),
+Interpersonal Relationships,Social,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),
+Life Narrative,Psychological & Self-Regulatory Functioning,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),
+Life Satisfaction,Mental Health & Emotional Functioning,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),
+Loneliness / Social Isolation,Social,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),
+Medication Use,Clinical & Medical History,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),
+Memory,Cognitive,Reclassified to Cognitive per DSA comment thread,
+Memory Failure Attributions,Cognitive; Psychological & Self-Regulatory Functioning,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),
+Memory Failures,Cognitive,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),
+Memory Perceived Control,Cognitive; Psychological & Self-Regulatory Functioning,Reclassified to Cognitive per DSA comment thread,
+Mental Health,Mental Health & Emotional Functioning,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),
+Motivation and Affect,Mental Health & Emotional Functioning,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),
+Nutrition / Dietary Habits,Physical Health & Lifestyle,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),
+Optimism,Psychological & Self-Regulatory Functioning,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),
+Other,Other,DSA-approved in mapping doc,
+Pain,Physical Health & Lifestyle,DSA-approved in mapping doc,
+Perceived Control,Psychological & Self-Regulatory Functioning,DSA-approved in mapping doc (suggested approval),Add Physical Health & Lifestyle when constructSubtype = Physical Activity
+Personality Pathology,Psychological & Self-Regulatory Functioning,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),
+Personality — Big Five,Psychological & Self-Regulatory Functioning,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),
+Physical / Somatic Symptoms,Physical Health & Lifestyle,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),
+Physical Activity,Physical Health & Lifestyle,DSA-approved in mapping doc,
+Physical Activity Attributions,Physical Health & Lifestyle; Psychological & Self-Regulatory Functioning,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),
+Physical and Cognitive Health,Physical Health & Lifestyle; Cognitive,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),
+Physical and Mental Health History,Clinical & Medical History,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),
+Positive Events,Mental Health & Emotional Functioning,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),
+Psychological Wellbeing,Mental Health & Emotional Functioning,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),
+Romantic Attachment,Social,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),
+Salivary Cortisol / HPA Axis,Biological / Physiological Measures,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),
+Secondary Control Beliefs,Psychological & Self-Regulatory Functioning,DSA-approved in mapping doc (suggested approval),
+Self-Compassion,Psychological & Self-Regulatory Functioning,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),
+Self-Regulation,Psychological & Self-Regulatory Functioning,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),Add Physical Health & Lifestyle when constructSubtype = Physical Activity
+Sleep,Physical Health & Lifestyle,DSA-approved in mapping doc,
+Sleep Attributions,Physical Health & Lifestyle; Psychological & Self-Regulatory Functioning,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),
+Sleep Disturbance,Physical Health & Lifestyle,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),
+Sleep Health,Physical Health & Lifestyle,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),
+Sleep Schedule,Physical Health & Lifestyle,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),
+Sleep-Related Impairment,Physical Health & Lifestyle,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),
+Social Cognition,Social,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),
+Social Contact,Social,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),
+Social Desirability,Other,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),
+Social Intelligence,Social,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),
+Stress,Mental Health & Emotional Functioning,DSA-approved in mapping doc,
+Study Administration,Other,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),
+Study Eligibility,Other,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),
+Substance Use,Physical Health & Lifestyle,Harmonized Dec 2026 from DSA approvals and mapping-doc comment threads (CLASSIC-86/87),

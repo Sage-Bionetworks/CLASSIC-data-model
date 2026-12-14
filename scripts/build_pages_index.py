@@ -52,12 +52,19 @@ def parse_semver(value):
 
 def extract_enum(prop: dict):
     """Collect allowed values for a property, including any nested in
-    anyOf/oneOf combiners. Returns a de-duplicated list or None."""
-    values = list(prop.get("enum", []) or [])
-    for combiner in ("anyOf", "oneOf", "allOf"):
-        for sub in prop.get(combiner, []) or []:
-            if isinstance(sub, dict):
-                values.extend(sub.get("enum", []) or [])
+    anyOf/oneOf combiners or, for array properties, in ``items``.
+    Returns a de-duplicated list or None."""
+    values = []
+    schemas = [prop]
+    items = prop.get("items")
+    if isinstance(items, dict):
+        schemas.append(items)
+    for schema in schemas:
+        values.extend(schema.get("enum", []) or [])
+        for combiner in ("anyOf", "oneOf", "allOf"):
+            for sub in schema.get(combiner, []) or []:
+                if isinstance(sub, dict):
+                    values.extend(sub.get("enum", []) or [])
     seen, deduped = set(), []
     for v in values:
         if v not in seen:
