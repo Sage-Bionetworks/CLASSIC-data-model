@@ -23,6 +23,9 @@ prefixes:
   EDAM: http://edamontology.org/
   SNOMEDCT: http://purl.bioontology.org/ontology/SNOMEDCT/
   SIO: http://semanticscience.org/resource/SIO_
+  MFOEM: http://purl.obolibrary.org/obo/MFOEM_
+  COGAT: http://www.cognitiveatlas.org/concept/id/
+  ELSST: https://elsst.cessda.eu/id/
 default_prefix: classic
 default_range: string
 
@@ -885,168 +888,250 @@ enums:
       model/mappings/construct_domain_mapping.csv for each value's constructDomain.
     permissible_values:
       Adaptability:
+        description: "Capacity to adjust flexibly to changing or stressful circumstances (e.g., ego-resiliency)."
         todos: [map this to an ontology]
       Adversity and Trauma:
+        description: "Exposure to adverse or traumatic events. DSA suggests grouping with stressor exposure."
         todos: [map this to an ontology]
       Affect / Mood:
+        description: "Momentary or general positive and negative feeling states, including mood and affect ratings."
         todos: [map this to an ontology (NCIT/Cognitive Atlas)]
       Aging Perceptions:
+        description: "Attitudes and beliefs about one's own aging (self-perceptions of aging)."
         todos: [map this to an ontology]
       Alcohol Use:
+        description: "Frequency and quantity of alcohol consumption."
         todos: [map this to an ontology]
       Anthropometrics and Handedness:
+        description: "Body measurements such as height and weight, and hand dominance."
         todos: [map this to an ontology]
       Anxiety:
+        description: "Anxious feelings, worry, or anxiety symptoms."
         todos: [map this to an ontology (NCIT/Cognitive Atlas)]
       Chronic Health Conditions:
+        description: "Presence of long-term health conditions such as diabetes or hypertension."
         todos: [map this to an ontology]
       Clinical History:
+        description: "Past and current medical diagnoses, treatments, and events."
         todos: [map this to an ontology]
       Cognition:
+        description: "Cognitive functioning in general, measured by performance or self-report, where a more specific cognitive construct is not reported. Self-reported cognition uses constructSubtype Subjective Cognition."
         todos: [map this to an ontology]
       Cognitive Function:
+        description: "General cognitive performance or status where a more specific cognitive construct is not reported."
         todos: [map this to an ontology]
       Cognitive Screening:
+        description: "Brief screening of global cognitive status used to flag possible impairment."
         todos: [map this to an ontology]
       Daily Living Skills:
+        description: "Skills needed for independent everyday functioning."
         todos: [map this to an ontology]
       Demographics:
+        description: "Participant characteristics such as age, sex, education, and income."
         todos: [map this to an ontology (CLASSIC-86)]
       Depressive Symptoms:
+        description: "Symptoms of depression such as low mood, anhedonia, and hopelessness (e.g., CES-D)."
         todos: [map this to an ontology]
       Device Non-Wear Tracking:
+        description: "Not a construct. Data-quality record of when a wearable device was not worn."
         todos: [map this to an ontology]
       Discrimination:
+        description: "Experiences of unfair treatment attributed to personal or social characteristics. Recorded as stressor exposure (constructSubtype Stressor Exposure)."
         todos: [map this to an ontology]
       Domain Value / Importance:
+        description: "Importance a person places on a life domain such as health, relationships, or work."
         todos: [map this to an ontology]
       Early Life Experiences:
+        description: "Experiences in childhood and adolescence, including adversity. DSA suggests grouping with stressor exposure."
         todos: [map this to an ontology]
       Emotional Approach Coping:
+        description: "Coping by actively processing and expressing emotions in response to stressors."
         todos: [map this to an ontology]
       Emotional Regulation:
+        description: "Strategies and abilities used to monitor, evaluate, and modify emotional reactions."
         todos: [map this to an ontology (Cognitive Atlas)]
       Emotional Well-being:
+        description: "Positive emotional states and the absence of distress in day-to-day life."
         todos: [map this to an ontology]
       Empathy:
+        description: "Tendency to understand and share others' emotional states, including perspective taking and empathic concern."
         todos: [map this to an ontology]
       Executive Function:
+        description: "Higher-order control processes such as planning, inhibition, set-shifting, and working memory updating."
         todos: [map this to an ontology (Cognitive Atlas)]
       Family Dynamics:
+        description: "Patterns of interaction, support, and conflict within a family."
         todos: [map this to an ontology]
       Fatigue:
+        description: "Feelings of tiredness or lack of energy."
         todos: [map this to an ontology]
       Forgiveness:
+        description: "Tendency to forgive oneself and others, or to feel forgiven, after interpersonal offenses."
         todos: [map this to an ontology]
       Functional Health — ADLs:
+        description: "Ability to perform basic and instrumental activities of daily living (ADLs and IADLs)."
         todos: [map this to an ontology]
       Functional Limitation:
+        description: "Limitations in daily role or social activities attributed to physical or emotional health."
         todos: [map this to an ontology]
       General Health Status:
+        description: "Overall self-rated or reported health."
         todos: [map this to an ontology]
       Goal Disengagement and Re-engagement:
+        description: "Ability to withdraw effort from unattainable goals and commit to new ones."
         todos: [map this to an ontology]
       Goal Engagement:
+        description: "Commitment to and active pursuit of goals, in general or within a life domain."
         todos: [map this to an ontology]
       Goal Striving:
+        description: "Investment of time, effort, and persistence toward pursuing a goal, including selective primary control."
         todos: [map this to an ontology]
       Health Behaviors:
+        description: "Health-related behaviors such as exercise, diet, smoking, and preventive care."
         todos: [map this to an ontology]
       Healthcare Utilization:
+        description: "Use of healthcare services such as doctor visits and hospitalizations."
         todos: [map this to an ontology]
       Identity:
+        description: "Sense of belonging to and attitudes about social identity groups (e.g., ethnic identity, disability identity)."
         todos: [map this to an ontology]
       Inflammatory Biomarkers / HPA Axis:
+        description: "Circulating markers of inflammation such as CRP and IL-6."
         todos: [map this to an ontology]
       Interpersonal Relationships:
+        description: "Quality and characteristics of relationships with others."
         todos: [map this to an ontology]
       Life Narrative:
+        description: "How a person constructs and tells the story of their life."
         todos: [map this to an ontology]
       Life Satisfaction:
+        description: "Global, cognitive evaluation of satisfaction with one's life."
         todos: [map this to an ontology]
       Loneliness / Social Isolation:
+        description: "Perceived social isolation or the subjective feeling of lacking satisfying social connection."
         todos: [map this to an ontology]
       Medication Use:
+        description: "Current or past use of medications."
         todos: [map this to an ontology]
       Memory:
+        description: "Encoding, storage, and retrieval of information, measured by performance or self-report."
         todos: [map this to an ontology (Cognitive Atlas)]
       Memory Failure Attributions:
+        description: "Causes a person assigns to their memory failures, such as effort, age, health, or busyness."
         todos: [map this to an ontology]
       Memory Failures:
+        description: "Everyday lapses in memory such as forgetting appointments or misplacing objects."
         todos: [map this to an ontology]
       Memory Perceived Control:
+        description: "Beliefs about one's ability to control or influence one's own memory performance."
         todos: [map this to an ontology]
       Mental Health:
+        description: "Broad mental health status where a study does not report a more specific construct."
         todos: [map this to an ontology]
       Motivation and Affect:
+        description: "Momentary motivation alongside affective state, typically from ecological momentary assessment."
         todos: [map this to an ontology]
       Nutrition / Dietary Habits:
+        description: "Food and drink intake and eating habits."
         todos: [map this to an ontology]
       Optimism:
+        description: "Generalized expectation that good rather than bad outcomes will occur."
         todos: [map this to an ontology]
       Other:
+        description: "A construct that does not fit any listed value. Describe it in constructDescription."
         todos: [map this to an ontology (CLASSIC-86)]
       Pain:
+        description: "Pain intensity, frequency, or interference."
         todos: [map this to an ontology]
       Perceived Control:
+        description: "Beliefs about one's ability to influence outcomes in one's life, in general or within a life domain."
         todos: [map this to an ontology]
       Personality Pathology:
+        description: "Maladaptive personality features and personality disorder symptoms (e.g., MAPP, PiCD, SIDP)."
         todos: [map this to an ontology]
       Personality — Big Five:
+        description: "Big Five personality traits: extraversion, agreeableness, conscientiousness, neuroticism, and openness."
         todos: [map this to an ontology]
       Physical / Somatic Symptoms:
+        description: "Bodily symptoms such as aches, gastrointestinal problems, or dizziness."
         todos: [map this to an ontology]
       Physical Activity:
+        description: "Bodily movement and exercise, measured by self-report or device."
         todos: [map this to an ontology]
       Physical Activity Attributions:
+        description: "Causes a person assigns to their success or difficulty being physically active."
         todos: [map this to an ontology]
       Physical and Cognitive Health:
+        description: "Combined self-report of physical and cognitive health (e.g., RAND-36). Cross-classification with Cognitive was requested."
         todos: [map this to an ontology]
       Physical and Mental Health History:
+        description: "History of physical and mental health conditions."
         todos: [map this to an ontology]
       Positive Events:
+        description: "Occurrence and appraisal of positive or uplifting everyday events."
         todos: [map this to an ontology]
       Psychological Wellbeing:
+        description: "Eudaimonic well-being such as purpose, growth, autonomy, and self-acceptance."
         todos: [map this to an ontology]
       Romantic Attachment:
+        description: "Attachment-related anxiety and avoidance in close or romantic relationships."
         todos: [map this to an ontology]
       Salivary Cortisol / HPA Axis:
+        description: "Cortisol measured in saliva as an index of hypothalamic-pituitary-adrenal (HPA) axis activity."
         todos: [map this to an ontology]
       Secondary Control Beliefs:
+        description: "Beliefs about adjusting one's goals, expectations, or interpretations when outcomes cannot be changed directly."
         todos: [map this to an ontology]
       Self-Compassion:
+        description: "Treating oneself with kindness and understanding in the face of difficulty or failure."
         todos: [map this to an ontology]
       Self-Regulation:
+        description: "Processes used to monitor and direct one's behavior toward goals, in general or within a life domain."
         todos: [map this to an ontology]
       Sleep:
+        description: "Sleep quantity, quality, and timing, measured by self-report or device."
         todos: [map this to an ontology]
       Sleep Attributions:
+        description: "Causes a person assigns to their sleep problems."
         todos: [map this to an ontology]
       Sleep Disturbance:
+        description: "Perceived difficulties falling or staying asleep and sleep quality problems (e.g., PROMIS Sleep Disturbance)."
         todos: [map this to an ontology]
       Sleep Health:
+        description: "Multidimensional sleep health, such as satisfaction, alertness, timing, efficiency, and duration."
         todos: [map this to an ontology]
       Sleep Schedule:
+        description: "Timing and regularity of sleep, such as bedtime and wake time."
         todos: [map this to an ontology]
       Sleep-Related Impairment:
+        description: "Daytime sleepiness and functional impairment attributed to sleep problems (e.g., PROMIS Sleep-Related Impairment)."
         todos: [map this to an ontology]
       Social Cognition:
+        description: "Thoughts and appraisals about social interactions and relationships (e.g., feeling understood, resentment)."
         todos: [map this to an ontology]
       Social Contact:
+        description: "Frequency, mode, or duration of contact with other people."
         todos: [map this to an ontology]
       Social Desirability:
+        description: "Tendency to respond in a socially favorable way; used to assess response bias."
         todos: [map this to an ontology]
       Social Intelligence:
+        description: "Ability to understand and act effectively in social situations, including social information processing and social skills."
         todos: [map this to an ontology]
       Stress:
+        description: "Stress experiences. Use constructSubtype to distinguish Stressor Exposure (whether a stressor occurred) from Stress Appraisal / Perceived Stress (how stressful it was)."
         todos: [map this to an ontology (NCIT/Cognitive Atlas)]
       Study Administration:
+        description: "Not a construct. Study identifiers, timestamps, and design or administrative variables."
         todos: [map this to an ontology]
       Study Eligibility:
+        description: "Not a construct. Administrative record of study eligibility screening."
         todos: [map this to an ontology]
       Substance Use:
+        description: "Use of tobacco, alcohol, cannabis, or other substances."
         todos: [map this to an ontology]
       Unknown:
+        description: "Construct not reported or could not be determined."
         todos: [map this to an ontology]
   construct_subtype_enum:
     description: >-
