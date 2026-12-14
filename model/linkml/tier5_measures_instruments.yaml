@@ -50,6 +50,7 @@ classes:
       - sensors
       - measureID
       - measuredConstruct
+      - constructSubtype
       - constructDomain
       - constructDescription
       - measureType
@@ -121,12 +122,23 @@ slots:
       A conceptual domain or construct that a study collected data on (e.g.,
       depression, working memory, physical activity).
     range: measured_construct_enum
+    multivalued: true
+  constructSubtype:
+    title: constructSubtype
+    description: >-
+      Optional finer-grained subtype of the measuredConstruct, such as Stressor
+      Exposure vs Stress Appraisal for Stress, or the topic of a
+      topic-specific construct (e.g., Perceived Control about Physical Activity).
+    range: construct_subtype_enum
+    multivalued: true
   constructDomain:
     title: constructDomain
     description: >-
       Broad domain of the measured construct, derived from measuredConstruct
-      using the approved measuredConstruct -> constructDomain mapping.
+      using the approved measuredConstruct -> constructDomain mapping. A record
+      may carry more than one domain when a construct is cross-classified.
     range: construct_domain_enum
+    multivalued: true
   constructDescription:
     title: constructDescription
     description: One-sentence description of how the construct was operationalized in the study.

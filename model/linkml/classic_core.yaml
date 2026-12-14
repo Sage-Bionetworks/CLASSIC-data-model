@@ -623,6 +623,7 @@ enums:
     description: >-
       Approved CLASSIC construct domains (DSA-approved; see the
       measuredConstruct -> constructDomain mapping doc and CLASSIC-87).
+      Social and Biological / Physiological Measures added Dec 2026 per DSA comments.
     permissible_values:
       Mental Health & Emotional Functioning:
         todos: [map this to an ontology (CLASSIC-86)]
@@ -637,6 +638,10 @@ enums:
       Clinical & Medical History:
         todos: [map this to an ontology (CLASSIC-86)]
       Demographics:
+        todos: [map this to an ontology (CLASSIC-86)]
+      Social:
+        todos: [map this to an ontology (CLASSIC-86)]
+      Biological / Physiological Measures:
         todos: [map this to an ontology (CLASSIC-86)]
       Other:
         todos: [map this to an ontology (CLASSIC-86)]
@@ -875,102 +880,198 @@ enums:
       Unknown:
         todos: [map this to an ontology]
   measured_construct_enum:
+    description: >-
+      Harmonized CLASSIC measuredConstruct vocabulary (CLASSIC-86). See
+      model/mappings/construct_domain_mapping.csv for each value's constructDomain.
     permissible_values:
-      Anxiety:
-        todos: [map this to an ontology (NCIT/Cognitive Atlas)]
-      Stress:
-        todos: [map this to an ontology (NCIT/Cognitive Atlas)]
+      Adaptability:
+        todos: [map this to an ontology]
+      Adversity and Trauma:
+        todos: [map this to an ontology]
       Affect / Mood:
         todos: [map this to an ontology (NCIT/Cognitive Atlas)]
-      Emotional Regulation:
-        todos: [map this to an ontology (Cognitive Atlas)]
-      Psychological Well-being:
+      Aging Perceptions:
         todos: [map this to an ontology]
-      Social Functioning:
+      Alcohol Use:
         todos: [map this to an ontology]
-      Quality of Life:
+      Anthropometrics and Handedness:
         todos: [map this to an ontology]
-      Behavioral Symptoms:
-        todos: [map this to an ontology]
-      Attention:
-        todos: [map this to an ontology (Cognitive Atlas)]
-      Working Memory:
-        todos: [map this to an ontology (Cognitive Atlas)]
-      Executive Function:
-        todos: [map this to an ontology (Cognitive Atlas)]
-      Cognitive Flexibility:
-        todos: [map this to an ontology (Cognitive Atlas)]
-      Inhibitory Control:
-        todos: [map this to an ontology (Cognitive Atlas)]
-      Processing Speed:
-        todos: [map this to an ontology (Cognitive Atlas)]
-      Learning:
-        todos: [map this to an ontology (Cognitive Atlas)]
-      Memory:
-        todos: [map this to an ontology (Cognitive Atlas)]
-      Language:
-        todos: [map this to an ontology (Cognitive Atlas)]
-      Visuospatial Ability:
-        todos: [map this to an ontology]
-      Decision Making:
-        todos: [map this to an ontology (Cognitive Atlas)]
-      Motor Function:
-        todos: [map this to an ontology]
-      Balance and Gait:
-        todos: [map this to an ontology]
-      Sensory Processing:
-        todos: [map this to an ontology]
-      Sleep:
-        todos: [map this to an ontology]
-      Fatigue:
-        todos: [map this to an ontology]
-      Pain:
-        todos: [map this to an ontology]
-      Cognitive Impairment:
-        todos: [map this to an ontology]
-      Physical Activity:
-        todos: [map this to an ontology]
-      Sedentary Behavior:
-        todos: [map this to an ontology]
-      Dietary Intake:
-        todos: [map this to an ontology]
-      Body Composition:
-        todos: [map this to an ontology]
-      Cardiometabolic Health:
-        todos: [map this to an ontology]
-      Respiratory Function:
-        todos: [map this to an ontology]
-      General Health Status:
-        todos: [map this to an ontology]
-      Developmental Milestones:
-        todos: [map this to an ontology]
-      Adaptive Functioning:
-        todos: [map this to an ontology]
-      Daily Living Skills:
-        todos: [map this to an ontology]
-      Educational Attainment:
-        todos: [map this to an ontology]
-      Occupational Functioning:
-        todos: [map this to an ontology]
-      Environmental Exposure:
-        todos: [map this to an ontology]
-      Socioeconomic Status:
-        todos: [map this to an ontology]
-      Life Events:
-        todos: [map this to an ontology]
-      Seasonality:
-        todos: [map this to an ontology]
-      Demographics:
+      Anxiety:
+        todos: [map this to an ontology (NCIT/Cognitive Atlas)]
+      Chronic Health Conditions:
         todos: [map this to an ontology]
       Clinical History:
         todos: [map this to an ontology]
-      Medication Use:
+      Cognition:
+        todos: [map this to an ontology]
+      Cognitive Function:
+        todos: [map this to an ontology]
+      Cognitive Screening:
+        todos: [map this to an ontology]
+      Daily Living Skills:
+        todos: [map this to an ontology]
+      Demographics:
+        todos: [map this to an ontology (CLASSIC-86)]
+      Depressive Symptoms:
+        todos: [map this to an ontology]
+      Device Non-Wear Tracking:
+        todos: [map this to an ontology]
+      Discrimination:
+        todos: [map this to an ontology]
+      Domain Value / Importance:
+        todos: [map this to an ontology]
+      Early Life Experiences:
+        todos: [map this to an ontology]
+      Emotional Approach Coping:
+        todos: [map this to an ontology]
+      Emotional Regulation:
+        todos: [map this to an ontology (Cognitive Atlas)]
+      Emotional Well-being:
+        todos: [map this to an ontology]
+      Empathy:
+        todos: [map this to an ontology]
+      Executive Function:
+        todos: [map this to an ontology (Cognitive Atlas)]
+      Family Dynamics:
+        todos: [map this to an ontology]
+      Fatigue:
+        todos: [map this to an ontology]
+      Forgiveness:
+        todos: [map this to an ontology]
+      Functional Health — ADLs:
+        todos: [map this to an ontology]
+      Functional Limitation:
+        todos: [map this to an ontology]
+      General Health Status:
+        todos: [map this to an ontology]
+      Goal Disengagement and Re-engagement:
+        todos: [map this to an ontology]
+      Goal Engagement:
+        todos: [map this to an ontology]
+      Goal Striving:
         todos: [map this to an ontology]
       Health Behaviors:
         todos: [map this to an ontology]
+      Healthcare Utilization:
+        todos: [map this to an ontology]
+      Identity:
+        todos: [map this to an ontology]
+      Inflammatory Biomarkers / HPA Axis:
+        todos: [map this to an ontology]
+      Interpersonal Relationships:
+        todos: [map this to an ontology]
+      Life Narrative:
+        todos: [map this to an ontology]
+      Life Satisfaction:
+        todos: [map this to an ontology]
+      Loneliness / Social Isolation:
+        todos: [map this to an ontology]
+      Medication Use:
+        todos: [map this to an ontology]
+      Memory:
+        todos: [map this to an ontology (Cognitive Atlas)]
+      Memory Failure Attributions:
+        todos: [map this to an ontology]
+      Memory Failures:
+        todos: [map this to an ontology]
+      Memory Perceived Control:
+        todos: [map this to an ontology]
+      Mental Health:
+        todos: [map this to an ontology]
+      Motivation and Affect:
+        todos: [map this to an ontology]
+      Nutrition / Dietary Habits:
+        todos: [map this to an ontology]
+      Optimism:
+        todos: [map this to an ontology]
       Other:
+        todos: [map this to an ontology (CLASSIC-86)]
+      Pain:
+        todos: [map this to an ontology]
+      Perceived Control:
+        todos: [map this to an ontology]
+      Personality Pathology:
+        todos: [map this to an ontology]
+      Personality — Big Five:
+        todos: [map this to an ontology]
+      Physical / Somatic Symptoms:
+        todos: [map this to an ontology]
+      Physical Activity:
+        todos: [map this to an ontology]
+      Physical Activity Attributions:
+        todos: [map this to an ontology]
+      Physical and Cognitive Health:
+        todos: [map this to an ontology]
+      Physical and Mental Health History:
+        todos: [map this to an ontology]
+      Positive Events:
+        todos: [map this to an ontology]
+      Psychological Wellbeing:
+        todos: [map this to an ontology]
+      Romantic Attachment:
+        todos: [map this to an ontology]
+      Salivary Cortisol / HPA Axis:
+        todos: [map this to an ontology]
+      Secondary Control Beliefs:
+        todos: [map this to an ontology]
+      Self-Compassion:
+        todos: [map this to an ontology]
+      Self-Regulation:
+        todos: [map this to an ontology]
+      Sleep:
+        todos: [map this to an ontology]
+      Sleep Attributions:
+        todos: [map this to an ontology]
+      Sleep Disturbance:
+        todos: [map this to an ontology]
+      Sleep Health:
+        todos: [map this to an ontology]
+      Sleep Schedule:
+        todos: [map this to an ontology]
+      Sleep-Related Impairment:
+        todos: [map this to an ontology]
+      Social Cognition:
+        todos: [map this to an ontology]
+      Social Contact:
+        todos: [map this to an ontology]
+      Social Desirability:
+        todos: [map this to an ontology]
+      Social Intelligence:
+        todos: [map this to an ontology]
+      Stress:
+        todos: [map this to an ontology (NCIT/Cognitive Atlas)]
+      Study Administration:
+        todos: [map this to an ontology]
+      Study Eligibility:
+        todos: [map this to an ontology]
+      Substance Use:
         todos: [map this to an ontology]
       Unknown:
+        todos: [map this to an ontology]
+  construct_subtype_enum:
+    description: >-
+      Optional finer-grained subtype of a measuredConstruct (e.g., Stress ->
+      Stressor Exposure vs Stress Appraisal; topic-specific versions of a construct).
+    permissible_values:
+      Stressor Exposure:
+        todos: [map this to an ontology]
+      Stress Appraisal / Perceived Stress:
+        todos: [map this to an ontology]
+      Physical Activity:
+        todos: [map this to an ontology]
+      Domain Specific:
+        todos: [map this to an ontology]
+      Selective Primary Control:
+        todos: [map this to an ontology]
+      Subjective Memory:
+        todos: [map this to an ontology]
+      Subjective Cognition:
+        todos: [map this to an ontology]
+      Spouse/Romantic Partner:
+        todos: [map this to an ontology]
+      Family:
+        todos: [map this to an ontology]
+      Friends:
         todos: [map this to an ontology]
   measure_type_enum:
     permissible_values:
