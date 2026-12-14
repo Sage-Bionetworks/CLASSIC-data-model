@@ -1062,7 +1062,7 @@ enums:
         description: "Causes a person assigns to their success or difficulty being physically active."
         todos: [map this to an ontology]
       Physical and Cognitive Health:
-        description: "Combined self-report of physical and cognitive health (e.g., RAND-36). Cross-classification with Cognitive was requested."
+        description: "Combined self-report of physical and cognitive health. Cross-classification with Cognitive was requested."
         todos: [map this to an ontology]
       Physical and Mental Health History:
         description: "History of physical and mental health conditions."
