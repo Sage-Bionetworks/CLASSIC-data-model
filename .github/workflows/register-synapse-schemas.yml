@@ -39,8 +39,9 @@ jobs:
       pull-requests: write   # open the PR (main is protected, no direct pushes)
     env:
       SYNAPSE_AUTH_TOKEN: ${{ secrets.SYNAPSE_AUTH_TOKEN }}
-      # Pushes to main always bump the patch; manual runs can pick major/minor.
-      VERSION_BUMP: ${{ github.event_name == 'workflow_dispatch' && inputs.version_bump || 'patch' }}
+      # Manual runs pick the bump. Pushes to main bump the patch unless the merge
+      # commit message (which includes the PR title) contains [major] or [minor].
+      VERSION_BUMP: ${{ github.event_name == 'workflow_dispatch' && inputs.version_bump || (contains(github.event.head_commit.message, '[major]') && 'major') || (contains(github.event.head_commit.message, '[minor]') && 'minor') || 'patch' }}
       DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || '' }}
       # Branch the refreshed index lands on before being PR'd into main.
       UPDATE_BRANCH: automated/data-index-${{ github.run_id }}
